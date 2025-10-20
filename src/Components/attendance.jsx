@@ -163,15 +163,7 @@ const Attendance = () => {
                 </select>
               </div>
 
-              <div className="form-group">
-                <label>Class:</label>
-                <select value={selectedClass} onChange={e => setSelectedClass(e.target.value)}>
-                  <option value="">All Classes</option>
-                  {classes.map((cls, idx) => (
-                    <option key={cls || idx} value={cls || ''}>{cls || 'Unknown'}</option>
-                  ))}
-                </select>
-              </div>
+              
 
               <div className="bulk-actions">
                 <button type="button" className="bulk-btn present-btn" onClick={() => markAll('Present')}>Mark All Present</button>
@@ -221,6 +213,7 @@ const Attendance = () => {
                           <button
                             type="button"
                             className="history-btn"
+                            style={{backgroundColor: 'lightblue', color: 'white', padding: '10px 20px', borderRadius: '5px', cursor: 'pointer'}}
                             onClick={() => fetchStudentHistory(student._id)}
                           >
                             View History
